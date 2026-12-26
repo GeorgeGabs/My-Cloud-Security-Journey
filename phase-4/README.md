@@ -38,8 +38,7 @@ In this phase I learned how to protect data itself, not just the doors to it. I 
 
 - **No Object Lock** on the lab bucket. It has to be set at creation, and I didn't create the lab bucket with it.
 - **Data-event logging is off** to save credits, so object reads and deletes are not recorded.
-- **No bucket policy enforcing HTTPS** (`aws:SecureTransport`). I read the example but didn't add it, to avoid breaking my own uploads.
-- **Lesson 4 (CloudTrail event history)** is covered in my notes, but I have no screenshot of it in the evidence folder.
+- **No ongoing HTTPS-only policy.** I tested `aws:SecureTransport` and then removed the policy to keep the lab bucket in its earlier state.
 - **Secrets Manager was skipped** because it costs about $0.40 per secret per month. I used free Parameter Store instead.
 - **EventBridge rule and SNS subscription are kept** for the next phase. I'll delete them if costs build up.
 
